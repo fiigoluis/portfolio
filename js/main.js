@@ -3,6 +3,7 @@ const siteNav = document.querySelector("#site-nav");
 
 if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
   document.addEventListener("click", (event) => {
+    if (event.defaultPrevented) return;
     const link = event.target.closest("a");
     if (!link || link.target === "_blank" || link.hasAttribute("download")) return;
 

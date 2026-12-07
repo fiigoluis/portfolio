@@ -84,7 +84,6 @@ if (workGrid && workFilters) {
     });
   });
 
-  modal?.querySelector(".modal-back")?.addEventListener("click", closeProject);
   modal?.querySelector(".modal-close")?.addEventListener("click", closeProject);
   modal?.querySelector(".modal-arrow-prev")?.addEventListener("click", () => showProject(currentIndex - 1));
   modal?.querySelector(".modal-arrow-next")?.addEventListener("click", () => showProject(currentIndex + 1));
