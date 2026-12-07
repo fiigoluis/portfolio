@@ -69,19 +69,19 @@ h2 { font-size: clamp(2rem, 4vw, 2.75rem); letter-spacing: -0.04em; }
 .case-summary { position: absolute; left: 4rem; bottom: 2rem; z-index: 2; width: 442px; margin: 0; color: rgba(26, 31, 60, 0.72); font-size: 0.875rem; line-height: 1.55; }
 .case-visual { position: absolute; top: 50%; left: 72%; display: grid; place-items: center; width: 70%; height: 90%; transform: translate(calc(-50% + 96px), -50%) scale(1.1); border: 0; border-radius: 10px; background: transparent; z-index: 1; transition: transform 650ms cubic-bezier(0.22, 1, 0.36, 1); }
 .case-visual img { display: none; }
-.case-card-pink .case-visual { background: url("../Images/Case study background/Rolling around image.png") center / auto 80% no-repeat; }
-.case-card-orange .case-visual { background: url("../Images/Case study background/Rampa cash image.png") center / auto 80% no-repeat; }
-.case-card-green .case-visual { background: url("../Images/Case study background/Livwell Image.png") center / auto 80% no-repeat; }
-.case-card-lilac .case-visual { background: url("../Images/Case study background/Unique snack image.png") center / auto 80% no-repeat; }
+.case-card-pink .case-visual { background: url("../Images/case-study-background/rolling-around-image.png") center / auto 80% no-repeat; }
+.case-card-orange .case-visual { background: url("../Images/case-study-background/rampa-cash-image.png") center / auto 80% no-repeat; }
+.case-card-green .case-visual { background: url("../Images/case-study-background/livwell-image.png") center / auto 80% no-repeat; }
+.case-card-lilac .case-visual { background: url("../Images/case-study-background/unique-snack-image.png") center / auto 80% no-repeat; }
 .case-card:hover .case-visual, .case-card:focus-visible .case-visual { transform: translate(calc(-50% + 96px), -50%) scale(1.2); }
-.case-card-pink { background-color: #fff1f7; background-image: url("../Images/Case study background/Rolling Around.png"); background-position: center; background-repeat: no-repeat; background-size: 140% 140%; color: var(--text); }
+.case-card-pink { background-color: #fff1f7; background-image: url("../Images/case-study-background/rolling-around.png"); background-position: center; background-repeat: no-repeat; background-size: 140% 140%; color: var(--text); }
 .case-card-pink::before, .case-card-pink::after { background: rgba(255, 255, 255, 0.38); }
 .case-card-pink .case-card strong { border-color: var(--text); background: var(--text); color: var(--background); }
 .case-card-pink .case-summary { color: rgba(26, 31, 60, 0.72); }
 .case-card-pink strong:hover, .case-card-pink strong:focus-visible { border-color: #d81064; background: #d81064; color: #fcfcfc; }
-.case-card-orange { background-color: #f08e5c; background-image: url("../Images/Case study background/Rampa Cash.png"); background-position: center; background-repeat: no-repeat; background-size: 140% 140%; }
-.case-card-green { background-color: #759a88; background-image: url("../Images/Case study background/LivWell.png"); background-position: center; background-repeat: no-repeat; background-size: 140% 140%; }
-.case-card-lilac { background-color: #9b8db7; background-image: url("../Images/Case study background/Unique Snacks.png"); background-position: center; background-repeat: no-repeat; background-size: 140% 140%; color: #fcfcfc; }
+.case-card-orange { background-color: #f08e5c; background-image: url("../Images/case-study-background/rampa-cash.png"); background-position: center; background-repeat: no-repeat; background-size: 140% 140%; }
+.case-card-green { background-color: #759a88; background-image: url("../Images/case-study-background/livwell.png"); background-position: center; background-repeat: no-repeat; background-size: 140% 140%; }
+.case-card-lilac { background-color: #9b8db7; background-image: url("../Images/case-study-background/unique-snacks.png"); background-position: center; background-repeat: no-repeat; background-size: 140% 140%; color: #fcfcfc; }
 .case-card-lilac:hover, .case-card-lilac:focus-visible { color: #fcfcfc; }
 .case-card-lilac .case-summary { color: rgba(252, 252, 252, 0.78); }
 .case-card-orange strong:hover, .case-card-orange strong:focus-visible { border-color: #7b24e5; background: #7b24e5; color: #fcfcfc; }
@@ -100,10 +100,10 @@ h2 { font-size: clamp(2rem, 4vw, 2.75rem); letter-spacing: -0.04em; }
 .featured-grid a > span { align-self: flex-end; font-size: 1.25rem; line-height: 1; }
 .featured-grid h2 { font-size: 1.5rem; line-height: 1.35; font-weight: 400; }
 .featured-grid p { font-size: 0.875rem; line-height: 1.55; color: #6b7280; }
-.featured-grid a:nth-child(1)::before { background-image: url("../Images/Case study background/Rolling Around.png"); }
-.featured-grid a:nth-child(2)::before { background-image: url("../Images/Case study background/Rampa Cash.png"); }
-.featured-grid a:nth-child(3)::before { background-image: url("../Images/Case study background/LivWell.png"); }
-.featured-grid a:nth-child(4)::before { background-image: url("../Images/Case study background/Unique Snacks.png"); }
+.featured-grid a:nth-child(1)::before { background-image: url("../Images/case-study-background/rolling-around.png"); }
+.featured-grid a:nth-child(2)::before { background-image: url("../Images/case-study-background/rampa-cash.png"); }
+.featured-grid a:nth-child(3)::before { background-image: url("../Images/case-study-background/livwell.png"); }
+.featured-grid a:nth-child(4)::before { background-image: url("../Images/case-study-background/unique-snacks.png"); }
 .featured-grid a:hover::before, .featured-grid a:focus-visible::before { opacity: 1; }
 .featured-grid a:nth-child(1):hover h2, .featured-grid a:nth-child(1):focus-visible h2 { color: #d81064; }
 .featured-grid a:nth-child(2):hover h2, .featured-grid a:nth-child(2):focus-visible h2 { color: #7b24e5; }
@@ -128,12 +128,12 @@ h2 { font-size: clamp(2rem, 4vw, 2.75rem); letter-spacing: -0.04em; }
 .work-tile:hover .work-tile-image { transform: scale(1.1); }
 .work-tile h3 { margin-top: 0.75rem; font-size: 1rem; }
 .work-tile p { color: #6b7280; font-size: 0.875rem; }
-.work-tile-rolling .work-tile-image { background-image: url("../Images/Case study background/Rolling around image.png"); }
-.work-tile-rampa .work-tile-image { background-image: url("../Images/Case study background/Rampa cash image.png"); }
-.work-tile-livwell .work-tile-image { background-image: url("../Images/Case study background/Livwell Image.png"); }
-.work-tile-unique .work-tile-image { background-image: url("../Images/Case study background/Unique snack image.png"); }
-.work-tile-actadium .work-tile-image { background-image: url("../Images/Company /Actadium logo.png"); }
-.work-tile-adat .work-tile-image { background-image: url("../Images/Company /Adat Logo.png"); }
+.work-tile-rolling .work-tile-image { background-image: url("../Images/case-study-background/rolling-around-image.png"); }
+.work-tile-rampa .work-tile-image { background-image: url("../Images/case-study-background/rampa-cash-image.png"); }
+.work-tile-livwell .work-tile-image { background-image: url("../Images/case-study-background/livwell-image.png"); }
+.work-tile-unique .work-tile-image { background-image: url("../Images/case-study-background/unique-snack-image.png"); }
+.work-tile-actadium .work-tile-image { background-image: url("../Images/company/actadium-logo.png"); }
+.work-tile-adat .work-tile-image { background-image: url("../Images/company/adat-logo.png"); }
 .work-modal { position: fixed; inset: 0; z-index: 20; overflow: auto; padding: 4rem 5vw 3rem; background: #3f3f3f; color: #fcfcfc; }
 .work-modal[hidden] { display: none; }
 .work-modal-bar { position: relative; top: auto; width: min(76vw, 2400px); margin-inline: auto; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
