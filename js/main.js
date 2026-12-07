@@ -1,6 +1,21 @@
 const menuButton = document.querySelector(".menu-toggle");
 const siteNav = document.querySelector("#site-nav");
 
+if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  document.addEventListener("click", (event) => {
+    const link = event.target.closest("a");
+    if (!link || link.target === "_blank" || link.hasAttribute("download")) return;
+
+    const url = new URL(link.href, window.location.href);
+    const isSamePage = url.origin === window.location.origin && url.pathname === window.location.pathname;
+    if (isSamePage || url.protocol === "mailto:" || url.protocol === "tel:") return;
+
+    event.preventDefault();
+    document.body.classList.add("is-leaving");
+    window.setTimeout(() => { window.location.href = url.href; }, 420);
+  });
+}
+
 if (menuButton && siteNav) {
   menuButton.addEventListener("click", () => {
     const isOpen = siteNav.classList.toggle("is-open");

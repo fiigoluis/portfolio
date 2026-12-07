@@ -10,10 +10,12 @@
 *, *::before, *::after { box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: 1.5rem; }
 body, h1, h2, h3, p { margin: 0; }
-body { background: var(--background); color: var(--text); font-family: "Inter", Arial, sans-serif; line-height: 1.6; }
+body { background: var(--background); color: var(--text); font-family: "Inter", Arial, sans-serif; line-height: 1.6; animation: page-enter 700ms cubic-bezier(0.22, 1, 0.36, 1) both; transition: opacity 450ms ease; }
+body.is-leaving { opacity: 0; }
+@keyframes page-enter { from { opacity: 0; } to { opacity: 1; } }
 img { display: block; max-width: 100%; }
 a, button { font: inherit; }
-a { color: inherit; text-decoration: none; }
+a { color: inherit; text-decoration: none; transition: color 280ms ease, background-color 360ms ease, border-color 360ms ease, transform 500ms cubic-bezier(0.22, 1, 0.36, 1), opacity 360ms ease; }
 a:hover, a:focus-visible { color: var(--accent); }
 h1, h2, h3 { line-height: 1.15; }
 .container { width: min(100% - 3rem, var(--container-width)); margin-inline: auto; }
@@ -299,6 +301,12 @@ h2 { font-size: clamp(2rem, 4vw, 2.75rem); letter-spacing: -0.04em; }
   .site-footer { padding: 4rem 0; }
   .footer-grid { align-items: flex-start; flex-direction: column; gap: 2rem; }
   .footer-links { flex-wrap: wrap; gap: 1rem 1.5rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  body { animation: none; transition: none; }
+  a, button { transition: none; }
 }
 
 @keyframes logo-marquee {
